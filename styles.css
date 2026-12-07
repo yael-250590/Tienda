@@ -1,7 +1,27 @@
-#contendor{
+#encabezado{
     display: flex;
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    gap: 10px;
+    gap: 15px;
+    background-color:aliceblue;
+    border-radius: 8px;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(5, 74, 183);
+    font-weight: bold;
+}
+ul{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+li{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px ;
+    list-style-type: none;
+    border: 20px;
 }
