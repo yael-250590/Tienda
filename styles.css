@@ -141,3 +141,31 @@ footer {
     color: rgb(5, 74, 183);
     margin: 10px 0;
 }
+/* Estilos exclusivos para contacto.html */
+.form-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.form-contacto label {
+    font-weight: bold;
+    color: rgb(5, 74, 183);
+}
+
+.form-contacto input,
+.form-contacto textarea {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #cccccc;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.form-contacto .boton {
+    align-self: center;
+    border: none;
+    cursor: pointer;
+}
