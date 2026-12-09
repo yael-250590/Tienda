@@ -115,3 +115,29 @@ footer {
     color: rgb(5, 74, 183);
     font-weight: bold;
 }
+/* Estilos exclusivos para informacion.html */
+.bloque-info {
+    width: 780px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.bloque-info h3 {
+    margin-top: 0;
+    color: rgb(5, 74, 183);
+}
+
+.bloque-info p {
+    margin: 0;
+    color: #333333;
+    font-size: 16px;
+}
+/* Estilos exclusivos para productos.html */
+.tarjeta .precio {
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(5, 74, 183);
+    margin: 10px 0;
+}
